@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Brew & Bloom Café</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                ☕ Brew & Bloom
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        </nav>
+    </header>
+    
+
+<section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="welcome">WELCOME TO</p>
+
+            <h1>Brew & Bloom Café</h1>
+
+            <p>
+                Freshly brewed coffee, delicious food,
+                and beautiful moments — all in one place.
+            </p>
+
+            <a href="#menu" class="btn">Explore Our Menu</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+
+        <div class="section-title">
+            <p>WHO WE ARE</p>
+            <h2>About Our Café</h2>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-text">
+
+                <h3>A Little Cup of Happiness</h3>
+
+                <p>
+                    Brew & Bloom Café is a cozy place where great coffee
+                    meets delicious food and warm conversations.
+                </p>
+
+                <p>
+                    We believe that every cup of coffee should create
+                    a memorable experience. From freshly brewed coffee
+                    to freshly baked treats, everything is prepared
+                    with care.
+                </p>
+
+                <button class="btn" onclick="showMessage()">
+                    Why Choose Us?
+                </button>
+
+            </div>
+
+            <div class="about-box">
+                ☕
+                <h3>Freshly Brewed</h3>
+                <p>Quality coffee made with love.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+
+        <div class="section-title">
+            <p>OUR SPECIALS</p>
+            <h2>Explore Our Menu</h2>
+        </div>
+
+        <!-- Menu Filter Buttons -->
+        <div class="filter-buttons">
+
+            <button onclick="filterMenu('all')">All</button>
+
+            <button onclick="filterMenu('coffee')">
+                Coffee
+            </button>
+
+            <button onclick="filterMenu('snacks')">
+                Snacks
+            </button>
+
+            <button onclick="filterMenu('desserts')">
+                Desserts
+            </button>
+
+        </div>
+
+
+        <!-- Menu Items -->
+        <div class="menu-container">
+
+            <div class="menu-item coffee">
+
+                <div class="food-icon">☕</div>
+
+                <h3>Cappuccino</h3>
+
+                <p>
+                    Rich espresso with steamed milk and creamy foam.
+                </p>
+
+                <span>₹149</span>
+
+            </div>
+
+
+            <div class="menu-item coffee">
+
+                <div class="food-icon">🧋</div>
+
+                <h3>Cold Coffee</h3>
+
+                <p>
+                    Chilled creamy coffee with a delicious chocolate touch.
+                </p>
+
+                <span>₹129</span>
+
+            </div>
+
+
+            <div class="menu-item snacks">
+
+                <div class="food-icon">🥪</div>
+
+                <h3>Veg Sandwich</h3>
+
+                <p>
+                    Fresh vegetables, cheese and our special sauce.
+                </p>
+
+                <span>₹119</span>
+
+            </div>
+
+
+            <div class="menu-item snacks">
+
+                <div class="food-icon">🍟</div>
+
+                <h3>Café Fries</h3>
+
+                <p>
+                    Crispy golden fries served with our special dip.
+                </p>
+
+                <span>₹99</span>
+
+            </div>
+
+
+            <div class="menu-item desserts">
+
+                <div class="food-icon">🍰</div>
+
+                <h3>Chocolate Cake</h3>
+
+                <p>
+                    Soft chocolate cake topped with creamy frosting.
+                </p>
+
+                <span>₹159</span>
+
+            </div>
+
+
+            <div class="menu-item desserts">
+
+                <div class="food-icon">🍪</div>
+
+                <h3>Cookies</h3>
+
+                <p>
+                    Freshly baked crunchy cookies with chocolate chips.
+                </p>
+
+                <span>₹79</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+
+        <div class="section-title">
+
+            <p>WHAT WE OFFER</p>
+
+            <h2>Our Services</h2>
+
+        </div>
+
+
+        <div class="service-container">
+
+            <div class="service-card">
+
+                <div>🍽️</div>
+
+                <h3>Dine In</h3>
+
+                <p>
+                    Enjoy delicious food and coffee in our cozy café.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div>🛵</div>
+
+                <h3>Takeaway</h3>
+
+                <p>
+                    Order your favourite food and take it with you.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div>📦</div>
+
+                <h3>Home Delivery</h3>
+
+                <p>
+                    Get your favourite café treats delivered to your door.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+
+        <div class="section-title">
+
+            <p>GET IN TOUCH</p>
+
+            <h2>Contact Us</h2>
+
+        </div>
+
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>Visit Our Café</h3>
+
+                <p>📍 Nagpur, Maharashtra</p>
+
+                <p>📞 +91 98765 43210</p>
+
+                <p>📧 hello@brewandbloom.com</p>
+
+                <p>🕒 Mon - Sun: 9:00 AM - 10:00 PM</p>
+
+            </div>
+
+
+            <!-- Contact Form -->
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                >
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Your Message"
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>☕ Brew & Bloom Café</h3>
+
+        <p>
+            Good coffee. Good food. Good vibes.
+        </p>
+
+        <p class="copyright">
+            © 2026 Brew & Bloom Café. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
